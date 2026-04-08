@@ -5,7 +5,7 @@
 This project implements a complete autonomous exploration and mapping stack for a differential-drive Autonomous Guided Vehicle (AGV) using ROS 2 Humble and Gazebo. The robot is capable of spawning in an unknown, complex labyrinth, mapping the environment in real-time using SLAM, and autonomously navigating toward unexplored frontiers until the entire area is fully mapped — without any human intervention.
 
 **Full Autonomous Run (7.5 Minutes)**
-> 📹 *[Insert your 7.5-minute final run video or a sped-up GIF here]*
+> 📹 *[https://youtu.be/SPcYPO6hLzk]*
 
 ---
 
